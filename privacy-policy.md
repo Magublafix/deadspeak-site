@@ -54,10 +54,13 @@ permission screen.
   else: no content downloads, no web views, no remote images.
 - It contains **no analytics, no crash-reporting service, no advertising, and no
   third-party tracking** libraries. If something goes wrong while connecting sync, the
-  app can keep a short, on-device-only technical log of what happened (never your
-  account email, password or any token); it is cleared when the app closes and is never
-  sent anywhere unless you choose to share it yourself, for example by email, using the
-  "Share diagnostic info" button next to the error.
+  app can keep a short, on-device-only technical log of what happened: error codes and
+  Google's own description of the failure. It never includes your password or any
+  access token, and we filter out anything that looks like an email address before it
+  goes in the log — this is a best-effort filter for the obvious case, not a guarantee
+  that every possible account identifier is caught. The log is cleared when the app
+  closes and is never sent anywhere unless you choose to share it yourself, for example
+  by email, using the "Share diagnostic info" button next to the error.
 - It does **not** ask for access to your contacts, location, camera, microphone,
   photos, files, or any other personal information.
 - It does **not** use Android's own cloud backup (Android auto-backup is switched off for

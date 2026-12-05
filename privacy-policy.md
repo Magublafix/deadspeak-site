@@ -36,8 +36,8 @@ permission screen.
 - **Who receives it:** Google stores it for you under Google's own terms and privacy
   policy. The developer never receives it. What the app keeps about your
   Google account is Google's account id and, to show which account is connected, its
-  email address; both are stored only on your phone (to make sure each install syncs
-  with one account) and are never uploaded.
+  display name (never its email address); both are stored only on your phone (to make
+  sure each install syncs with one account) and are never uploaded.
 - **What it needs:** a Google account and Google Play services on the phone. Without
   them the app works exactly as before, minus sync.
 - **Stopping and deleting:** turning sync off stops the app syncing but leaves the copy

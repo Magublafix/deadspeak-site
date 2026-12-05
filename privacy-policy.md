@@ -1,6 +1,6 @@
 # Deadspeak Privacy Policy
 
-Last updated: 2026-11-21
+Last updated: 2026-12-05
 
 Deadspeak is a language-learning app for reading dead languages (currently Latin, with
 Ancient Greek as a preview), published by Magublafix Creations.
